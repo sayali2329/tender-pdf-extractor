@@ -188,7 +188,8 @@ export default function DataTable({ data, loading, onRefresh, onUploadNew, userI
                         {item.department_name || 'N/A'}
                       </p>
                       <p className="text-xs text-gray-500">
-                        {item.city || 'N/A'}, {item.state || 'N/A'}
+                        closing date: <span> </span>
+                        { item.closing_date || 'N/A'}
                       </p>
                     </div>
                   </td>
@@ -209,7 +210,7 @@ export default function DataTable({ data, loading, onRefresh, onUploadNew, userI
                       <span>{new Date(item.extracted_at).toLocaleDateString()}</span>
                     </div>
                   </td>
-                  <td className="px-6 py-4 text-right space-x-2">
+                  <td className="px-4 py-4 text-right space-x-1">
                     <button
                       onClick={() => handleView(item)}
                       className="inline-flex items-center px-3 py-1 text-xs font-medium text-blue-600 hover:text-blue-700 hover:bg-blue-50 rounded-md transition-colors"
